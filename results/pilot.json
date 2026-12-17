@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-17",
+  "cli_version": "1.5.32",
+  "requested_model": "gemini-4-hydrogen-medium",
+  "starter_sha256": "ddfe988342eaf6184955799da18458cf3356c87e88ba6c91b99d3ba7a4c739e9",
+  "runs": [
+    {
+      "plan": "paid",
+      "elapsed_seconds": 66.6,
+      "cli_seconds": 59.716634,
+      "turns": 1,
+      "input_tokens": 38704,
+      "output_tokens": 6500,
+      "thinking_tokens": 2821,
+      "cache_read_tokens": 154211,
+      "total_tokens": 45204,
+      "weekly_before": 0.9810311794281006,
+      "weekly_after": 0.9800448417663574,
+      "5h_before": 1,
+      "5h_after": 0.9960545897483826,
+      "offline_tests_passed": 200
+    },
+    {
+      "plan": "trial",
+      "elapsed_seconds": 60.41,
+      "cli_seconds": 52.907687,
+      "turns": 1,
+      "input_tokens": 35026,
+      "output_tokens": 7076,
+      "thinking_tokens": 3465,
+      "cache_read_tokens": 116102,
+      "total_tokens": 42102,
+      "weekly_before": 0.9271085262298584,
+      "weekly_after": 0.9252033233642578,
+      "5h_before": 1,
+      "5h_after": 0.9923794865608215,
+      "offline_tests_passed": 200
+    },
+    {
+      "plan": "free",
+      "elapsed_seconds": 320.82,
+      "cli_seconds": 315.055638,
+      "turns": 1,
+      "input_tokens": 49080,
+      "output_tokens": 6196,
+      "thinking_tokens": 2674,
+      "cache_read_tokens": 195726,
+      "total_tokens": 55276,
+      "weekly_before": 1,
+      "weekly_after": 0.9460976123809814,
+      "offline_tests_passed": 200
+    }
+  ]
+}

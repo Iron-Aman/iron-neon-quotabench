@@ -1,0 +1,15 @@
+# Local runs contain private account metadata and model output.
+/private-runs/
+**/before.json
+**/after.json
+**/conversation.json
+**/summary.json
+*.stderr.txt
+*.log
+.env*
+*.key
+*.pem
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/

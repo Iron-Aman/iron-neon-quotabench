@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use Iron Neon QuotaBench, please cite Aman Verma and identify the ALGO-20 pilot of 17 December 2026 when referencing its measurements."
+type: software
+title: "Iron Neon QuotaBench"
+authors:
+  - family-names: Verma
+    given-names: Aman
+abstract: >-
+  A reproducible Python coding workload and reporting tools for comparing
+  Antigravity CLI quota consumption, elapsed time and reported token use.
+  The ALGO-20 pilot includes one observation each for Free, Jio Pro trial
+  and Paid Pro accounts. The MIT license covers the software and template.
+  CC BY 4.0 covers the README and published pilot data.
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - coding agents
+  - quota measurement
+  - Antigravity CLI
+  - ALGO-20
